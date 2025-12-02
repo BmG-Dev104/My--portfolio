@@ -1,10 +1,10 @@
 
-// const testobeject ={   
-// name:"upam",
-// address:"kubwa"
-// }
-// console.log(document)
-// console.log(testobeject)
+ const testobeject ={   
+name:"Nkem",
+address:"kubwa"
+ }
+ console.log(document)
+ console.log(testobeject)
 
 // console.log(button)
 
